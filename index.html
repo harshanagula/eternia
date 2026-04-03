@@ -1,0 +1,1761 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Candeur Eternia — Premium Apartments in Bachupally | 2, 2.5 & 3 BHK Gated Community
+    </title>
+    <meta
+      name="description"
+      content="Discover Candeur Eternia - Premium 2, 2.5 & 3 BHK apartments in Bachupally. Gated community with 2 clubhouses, 69,000 sq.ft amenities. The upgrade your life has been waiting for."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="images/Logo black.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <!-- ══════════════════ POPUP ══════════════════ -->
+    <div class="popup-overlay" id="popup" role="dialog" aria-modal="true">
+      <div class="popup-box-new">
+        <button class="popup-close" id="popupClose" aria-label="Close">&times;</button>
+
+        <div id="popupFormWrap" class="popup-form-container">
+          <!-- Left Column - Benefits -->
+          <div class="popup-benefits">
+            <h2 class="popup-main-title">Let us call you back</h2>
+            <p class="popup-main-subtitle">
+              Thanks for your interest. Kindly provide us below details and we'll call you back.
+            </p>
+
+            <div class="benefit-items">
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+                <div class="benefit-text">Flexible callback</div>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div class="benefit-text">Set up visit at your convenience</div>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="1" x2="12" y2="23" />
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                  </svg>
+                </div>
+                <div class="benefit-text">Get industry best prices</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Column - Form -->
+          <div class="popup-form-area">
+            <form class="popup-form-new" id="popupForm" onsubmit="submitPopup(event)">
+              <div class="form-row-fields">
+                <div class="form-field">
+                  <input type="text" id="p_fname" placeholder="First name" required />
+                </div>
+                <div class="form-field">
+                  <input type="text" id="p_lname" placeholder="Last name" />
+                </div>
+              </div>
+
+              <div class="form-field phone-field">
+                <div class="country-code">
+                  <span class="flag">🇮🇳</span>
+                  <span class="code">+91</span>
+                </div>
+                <input
+                  type="tel"
+                  id="p_phone"
+                  placeholder="Phone number"
+                  required
+                  pattern="[0-9]{10}"
+                />
+              </div>
+
+              <div class="form-field">
+                <input type="email" id="p_email" placeholder="Email (optional)" />
+              </div>
+
+              <div class="form-row-fields">
+                <div class="form-field">
+                  <select id="p_config" required>
+                    <option value="">Configuration</option>
+                    <option>2 BHK</option>
+                    <option>2.5 BHK</option>
+                    <option>3 BHK</option>
+                    <option>Not Sure Yet</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <select id="p_budget" required>
+                    <option value="">Budget Range</option>
+                    <option>₹40-60 Lakhs</option>
+                    <option>₹60-80 Lakhs</option>
+                    <option>₹80L - 1Cr</option>
+                    <option>₹1 Cr+</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="popup-submit-new" id="popupSubmitBtn">Submit</button>
+              <div class="form-field checkbox-field">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="p_consent" checked />
+                  <span>
+                    I agree to be contacted by Candeur Eternia via call, SMS, email, or WhatsApp.
+                  </span>
+                </label>
+              </div>
+            </form>
+          </div>
+          <!-- Right Column - Info Points -->
+          <div class="popup-info">
+            <h3 class="info-title">
+              Get more info
+              <br />
+              on the project
+            </h3>
+            <ul class="info-list">
+              <li>Available Units</li>
+              <li>Floor Plans</li>
+              <li>Amenities Guide</li>
+              <li>Site Visit</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Success state -->
+        <div class="popup-success" id="popupSuccess">
+          <div class="success-icon">✓</div>
+          <h3 class="success-title">
+            Thank
+            <br />
+            <em>You!</em>
+          </h3>
+          <p class="success-msg">
+            Our team will reach out within 2 hours to arrange your private viewing at Candeur
+            Eternia.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Floating Action Buttons -->
+
+    <!-- ══════════════════ NAV ══════════════════ -->
+    <nav id="nav">
+      <div class="nav-logo">
+        <img src="images/Logo black.png" alt="Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="#residences">OverView</a></li>
+        <li><a href="#masterplan">Master Plan</a></li>
+        <li><a href="#floorplans">Floor Plans</a></li>
+        <li><a href="#clubhouse1">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#enquiry">Contact</a></li>
+      </ul>
+      <div class="nav-logoo">
+        <img src="images/logop.png" alt="Logo" />
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#residences" onclick="closeNav()">Overview</a>
+      <a href="#masterplan" onclick="closeNav()">Master Plan</a>
+      <a href="#floorplans" onclick="closeNav()">Floor Plans</a>
+      <a href="#clubhouse1" onclick="closeNav()">Amenities</a>
+      <a href="#gallery" onclick="closeNav()">Gallery</a>
+      <a href="#location" onclick="closeNav()">Location</a>
+      <a href="#enquiry" onclick="closeNav()">Contact</a>
+      <a
+        class="mn-cta"
+        href="#"
+        onclick="
+          closeNav();
+          openPopup();
+          return false;
+        "
+      >
+        Enquire Now
+      </a>
+    </div>
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-media">
+        <video id="heroVideo" class="hero-video" autoplay muted loop playsinline preload="metadata">
+          <source src="images/mobile.mp4" media="(max-width:768px)" type="video/mp4" />
+          <source src="images/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+    <section class="hero-1" id="residences">
+      <div class="hero-content">
+        <div class="hero-label">Premium Gated Community · Bachupally</div>
+        <h1 class="hero-title">
+          The Upgrade Your Life
+          <br />
+          <em>Has Been Waiting For</em>
+        </h1>
+        <p class="intro-body">
+          There comes a time when the home that once felt perfect begins to feel smaller than the
+          life you’re living.
+          <span>Candeur Eternia</span>
+          is curated for those moments of transition. A thoughtfully planned gated community
+          offering 2, 2.5 & 3 BHK premium lifestyle homes, designed to bring ease, balance, and
+          quiet luxury into everyday living. Here, spaces open up, life slows down, and comfort
+          finds a new rhythm.
+        </p>
+        <p class="hero-subtitle">
+          Just off Miyapur Extension, rises a new collection of premium apartments in Bachupally,
+          created for families ready to move forward - without moving away.
+        </p>
+
+        <div class="hero-ctas">
+          <button class="btn-primary" onclick="openPopup()">Register for Priority Access</button>
+        </div>
+      </div>
+      <div class="intro-image">
+        <img src="images/img31.jpg" alt="Eternia" />
+        <!-- <div class="intro-image-badge">
+          <div class="badge-text">RERA Registered</div>
+          <div class="badge-sub">RERA No: P02400006874</div>
+        </div> -->
+      </div>
+    </section>
+    <!-- ══════════════════ RERA SECTION ══════════════════ -->
+    <section class="rera-section">
+      <div class="rera-inner">
+        <div>
+          <p class="rera-heading">Regulatory Approvals</p>
+          <div class="rera-gold-line"></div>
+        </div>
+
+        <div class="rera-row">
+          <div class="rera-cell">
+            <span class="rera-label">RERA Number</span>
+            <span class="rera-value">
+              P52100012345
+              <span class="rera-badge">Registered</span>
+            </span>
+          </div>
+
+          <div class="rera-sep"></div>
+
+          <div class="rera-cell">
+            <span class="rera-label">Building Permit Number</span>
+            <span class="rera-value">PP/2024/0078/MH</span>
+          </div>
+
+          <div class="rera-sep"></div>
+
+          <div class="rera-cell">
+            <span class="rera-label">RERA Website</span>
+            <a href="https://rera.telangana.gov.in/" class="rera-link" target="_blank">
+              rera.telangana.gov.in ↗
+            </a>
+          </div>
+        </div>
+
+        <p class="rera-note">* All details are subject to RERA regulations and applicable laws</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════ INTRO ══════════════════ -->
+    <section class="intro reveal">
+      <div class="intro-image">
+        <img src="images/img40.jpg" alt="Eternia" />
+      </div>
+      <div class="intro-text">
+        <div class="section-tag">A Premium Gated Community in Bachupally</div>
+        <h2 class="section-title">
+          Designed for the Life
+          <br />
+          <em>You're Growing Into</em>
+        </h2>
+        <p class="intro-body">
+          Candeur Eternia with its 2, 2.5 & 3 BHK premium apartments is crafted for modern families
+          who want to stay rooted in Bachupally while upgrading their lifestyle.
+        </p>
+        <p class="intro-body">
+          With two expansive clubhouses, a thoughtfully planned micro-climate within the community,
+          and contemporary architecture, Eternia delivers a sense of balance rarely found in today's
+          crowded developments. Here, luxury isn't loud. It's intentional, comfortable, and deeply
+          liveable.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════ HIGHLIGHTS ══════════════════ -->
+    <section class="highlights" id="highlights">
+      <div class="highlights-header reveal">
+        <div class="section-tag">Key Features</div>
+        <h2 class="section-title">
+          Candeur Eternia
+          <br />
+          <em>at a Glance</em>
+        </h2>
+      </div>
+
+      <div class="highlights-grid reveal">
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <div class="highlight-value">7</div>
+          <div class="highlight-label">Acres</div>
+          <div class="highlight-sub">Premium Living Space</div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="7" height="7" />
+              <rect x="14" y="3" width="7" height="7" />
+              <rect x="14" y="14" width="7" height="7" />
+              <rect x="3" y="14" width="7" height="7" />
+            </svg>
+          </div>
+          <div class="highlight-value">2, 2.5, 3</div>
+          <div class="highlight-label">BHK Configurations</div>
+          <div class="highlight-sub">Premium Apartments</div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <div class="highlight-value">68,000 +</div>
+          <div class="highlight-label">Sq.Ft. Amenities</div>
+          <div class="highlight-sub">Two Grand Clubhouses</div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg>
+          </div>
+          <div class="highlight-value">1,462 - 2192</div>
+          <div class="highlight-label">Sq.Ft. Onwards</div>
+          <div class="highlight-sub">Spacious Floor Plans</div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2v20M2 12h20" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+          </div>
+          <div class="highlight-value">Private</div>
+          <div class="highlight-label">Micro-climate</div>
+          <div class="highlight-sub">Natural Cooling System</div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+          </div>
+          <div class="highlight-value">5 min</div>
+          <div class="highlight-label">to ORR</div>
+          <div class="highlight-sub">Prime Connectivity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ LOCATION ══════════════════ -->
+    <section class="location" id="location">
+      <div class="reveal">
+        <div class="section-tag">Prime Location</div>
+        <h2 class="section-title">
+          Stay in Bachupally.
+          <br />
+          <em>Upgrade Everything Else</em>
+        </h2>
+        <p
+          style="
+            font-size: 13px;
+            line-height: 2;
+            color: rgba(31, 41, 55, 0.65);
+            max-width: 580px;
+            margin: 14px 0 36px;
+          "
+        >
+          Bachupally has become one of Hyderabad's most sought-after residential hubs – and Candeur
+          Eternia places you right where you belong. You don't need to move away to move up.
+        </p>
+      </div>
+      <div class="location-grid reveal">
+        <div class="location-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.0213094240366!2d78.37399387493859!3d17.54315838337085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8d0008a574bb%3A0x6d164d1433e72c3d!2sCandeur%20Eternia%20Bachupally!5e1!3m2!1sen!2sin!4v1771480176505!5m2!1sen!2sin"
+            width="670"
+            height="460"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="distances">
+          <div
+            style="
+              font-size: 12px;
+              color: var(--text-muted);
+              letter-spacing: 0.1em;
+              margin-bottom: 14px;
+              text-transform: uppercase;
+            "
+          >
+            Nearby Landmarks
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">ORR (Mallampet Exit)</span>
+            <div class="distance-time">
+              <span class="distance-mins">5</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">HITEC City</span>
+            <div class="distance-time">
+              <span class="distance-mins">20</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">Gachibowli</span>
+            <div class="distance-time">
+              <span class="distance-mins">25</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">Kukatpally</span>
+            <div class="distance-time">
+              <span class="distance-mins">12</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">Oakridge International School</span>
+            <div class="distance-time">
+              <span class="distance-mins">8</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">Silver Oaks School</span>
+            <div class="distance-time">
+              <span class="distance-mins">10</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+          <div class="distance-row">
+            <span class="distance-name">DPS School</span>
+            <div class="distance-time">
+              <span class="distance-mins">7</span>
+              <span class="distance-unit">mins</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Masterplan-->
+    <section class="masterplan" id="masterplan">
+      <div class="masterplan-inner reveal">
+        <!-- LEFT: Content -->
+        <div class="masterplan-content">
+          <div class="section-tag">Master Layout</div>
+          <h2 class="section-titlee">
+            <em>7 Acres</em>
+            Designed
+            <br />
+            Around Life
+          </h2>
+          <p class="masterplan-desc">
+            Candeur Eternia master layout prioritises movement, openness and comfort. There's room
+            to pause, room to gather, room to simply exist without noise pressing in. The true value
+            isn't only inside the apartment – it's in how the community feels once you step out of
+            it.
+          </p>
+          <br>
+          <p class="masterplan-desc">
+            Because the true value of Candeur Eternia, a gated community with 2 &amp; 3 BHK flats
+            near Miyapur isn't only inside the apartment – it's in how the community feels once you
+            step out of it.
+          </p>
+          <br>
+          <p class="masterplan-desc">
+            Premium 2, 2.5 & 3 BHK apartments that respond to actual living patterns – quiet
+            work-from-home corners, living areas that welcome togetherness, and natural light that
+            changes the mood of the day.
+          </p>
+        </div>
+
+        <!-- RIGHT: Image -->
+        <div class="masterplan-image-col">
+          <div class="masterplan-wrap" id="masterplanWrap" title="Click to zoom">
+            <img class="masterplan-img" src="images/masterplan-1.jpeg" alt="Eternia Master Plan" />
+            <div class="zoom-badge">
+              <svg
+                width="14"
+                height="14"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <line x1="16.5" y1="16.5" x2="22" y2="22" />
+                <line x1="11" y1="8" x2="11" y2="14" />
+                <line x1="8" y1="11" x2="14" y2="11" />
+              </svg>
+              Zoom
+            </div>
+          </div>
+          <p class="masterplan-caption">
+            <svg
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="22" y2="22" />
+            </svg>
+            Click on image to zoom
+          </p>
+        </div>
+      </div>
+
+      <!-- Lightbox Overlay -->
+      <div class="masterplan-overlay" id="masterplanOverlay">
+        <span class="overlay-close" id="overlayClose">&times;</span>
+        <img src="images/masterplan.jpeg" alt="Eternia Master Plan – Full View" />
+      </div>
+    </section>
+
+    <!-- ══════════════════ FLOORPLAN ══════════════════ -->
+    <section class="floorplans" id="floorplans">
+      <div class="fp">
+        <div class="fp-head">
+          <div class="fp-tag">Floor Plans</div>
+          <div class="fp-title">
+            Every Square Foot
+            <br />
+            <em>Considered</em>
+          </div>
+        </div>
+
+        <!-- BHK Tabs -->
+        <div class="fp-bhk-tabs">
+          <button class="fp-bhk-tab active" onclick="switchBhk('3bhk', this)">3 BHK</button>
+          <button class="fp-bhk-tab" onclick="switchBhk('25bhk', this)">2.5 BHK</button>
+          <button class="fp-bhk-tab" onclick="switchBhk('2bhk', this)">2 BHK</button>
+        </div>
+
+        <!-- Tower Filter -->
+        <!-- Tower Selector -->
+        <div class="fp-tower-tabs">
+          <button class="fp-tower-tab active" onclick="switchTower('A', this)">Tower A</button>
+          <button class="fp-tower-tab" onclick="switchTower('B', this)">Tower B</button>
+          <button class="fp-tower-tab" onclick="switchTower('C', this)">Tower C</button>
+          <button class="fp-tower-tab" onclick="switchTower('D', this)">Tower D</button>
+        </div>
+
+        <!-- 3 BHK -->
+        <div id="panel-3bhk" class="fp-panel active">
+          <div id="tp-3bhk-A" class="fp-type-panel active">
+            <div class="fp-img-card" data-tower="A,B,C,D" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_2192_West_Facing.jpg"
+                alt="3 BHK Size- 2192 S.FT."
+              />
+              <div class="fp-lbl">West Facing 2192 SQ.FT.</div>
+            </div>
+            <div class="fp-img-card" data-tower="A,B,C" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_2192_East_facing.jpg"
+                alt="3 BHK Size- 2192 S.FT."
+              />
+              <div class="fp-lbl">East Facing 2192 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="A,B" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_2004_West_Facing.jpg"
+                alt="3 BHK Size- 2004 S.FT."
+              />
+              <div class="fp-lbl">West Facing 2004 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="A,C" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_2004_East_Facing.jpg"
+                alt="3 BHK Size- 2004 S.FT."
+              />
+              <div class="fp-lbl">East Facing 2004 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="A,C,D" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1874_West_Facing.jpg"
+                alt="3 BHK Size- 1874 S.FT."
+              />
+              <div class="fp-lbl">West Facing 1874 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="B,D" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1874_East_Facing.jpg"
+                alt="3 BHK Size- 1874 S.FT."
+              />
+              <div class="fp-lbl">East Facing 1874 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="C" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1779_West_Facing.jpg"
+                alt="3 BHK Size- 1779 S.FT."
+              />
+              <div class="fp-lbl">West Facing 1779 S.FT</div>
+            </div>
+            <div class="fp-img-card" data-tower="B" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1681_East_Facing.jpg"
+                alt="3 BHK Size- 1681 S.FT."
+              />
+              <div class="fp-lbl">East Facing 1681 S.FT</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.5 BHK -->
+        <div id="panel-25bhk" class="fp-panel">
+          <div id="tp-25bhk-A" class="fp-type-panel active">
+            <div class="fp-img-card" data-tower="B" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1619_East_Facing.jpg"
+                alt="2.5 BHK Size - 1619 S.FT."
+              />
+              <div class="fp-lbl">East Facing 1619 S.FT.</div>
+            </div>
+            <div class="fp-img-card" data-tower="C" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1590_West_Facing.jpg"
+                alt="2.5 BHK Size - 1590 S.FT."
+              />
+              <div class="fp-lbl">West Facing 1590 S.FT.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 BHK -->
+        <div id="panel-2bhk" class="fp-panel">
+          <div id="tp-2bhk-A" class="fp-type-panel active">
+            <div class="fp-img-card" data-tower="D" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1462_East_Facing.jpg"
+                alt="2 BHK Size _ 1462 S.FT."
+              />
+              <div class="fp-lbl">East Facing 1462 S.FT.</div>
+            </div>
+            <div class="fp-img-card" data-tower="C" onclick="openLb(this)">
+              <img
+                src="images/3462_CANDEUR50_BACHUPALLY_1546_North_Facing.jpg"
+                alt="2 BHK Size - 1546 S.FT."
+              />
+              <div class="fp-lbl">North Facing 1546 S.FT.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- No results message -->
+        <div
+          id="fp-no-results"
+          style="display: none; text-align: center; padding: 2rem; color: #888"
+        >
+          No floor plans available for this combination.
+        </div>
+
+        <div class="download-btn-wrapper">
+          <button onclick="openPopup()" class="download-btn">Download Price Sheet</button>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="fp-lb" id="fpLb" onclick="closeLb()">
+        <button class="fp-lb-close" onclick="closeLb()">✕</button>
+        <button
+          class="fp-lb-nav fp-lb-prev"
+          onclick="
+            event.stopPropagation();
+            navLb(-1);
+          "
+        >
+          &#8592;
+        </button>
+        <img id="fpLbImg" src="" alt="" />
+        <button
+          class="fp-lb-nav fp-lb-next"
+          onclick="
+            event.stopPropagation();
+            navLb(1);
+          "
+        >
+          &#8594;
+        </button>
+        <div class="fp-lb-label" id="fpLbLabel"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ HIGHLIGHTS SECTION ══════════════════ -->
+
+    <!-- ══════════════════ CLUBHOUSE 1 ══════════════════ -->
+    <section class="clubhouse" id="clubhouse1">
+      <div class="reveal">
+        <div class="section-tag">Clubhouse 1</div>
+        <h2 class="section-title">
+          Fitness, Sports &
+          <br />
+          <em>Social Living</em>
+        </h2>
+        <p
+          style="
+            font-size: 13px;
+            line-height: 2;
+            color: rgba(31, 41, 55, 0.65);
+            max-width: 640px;
+            margin: 14px 0 46px;
+          "
+        >
+          The first clubhouse is dedicated to active living, wellness, and community connections.
+          State-of-the-art facilities designed for every member of the family.
+        </p>
+      </div>
+
+      <div class="clubhouse-grid reveal">
+        <div class="amenity-item">
+          <div class="amenity-icon">🏊</div>
+          <div class="amenity-name">2 Swimming Pools</div>
+          <div class="amenity-desc">
+            Resort-style swimming pools with dedicated lanes for fitness enthusiasts and play zones
+            for families.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏋️</div>
+          <div class="amenity-name">Cardio Gymnasium</div>
+          <div class="amenity-desc">
+            Fully equipped cardio gym with treadmills, cross-trainers, and cycling stations for
+            complete cardiovascular fitness.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">💃</div>
+          <div class="amenity-name">Aerobics Lounge</div>
+          <div class="amenity-desc">
+            Dedicated space for aerobics, Zumba, and group fitness classes with professional
+            instruction facilities.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏸</div>
+          <div class="amenity-name">2 Badminton Courts</div>
+          <div class="amenity-desc">
+            Double-height badminton courts with professional flooring and lighting for competitive
+            play.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🎾</div>
+          <div class="amenity-name">Squash Court</div>
+          <div class="amenity-desc">
+            Double-height international standard squash court for intense workouts and competitive
+            matches.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏓</div>
+          <div class="amenity-name">Table Tennis & Indoor Games</div>
+          <div class="amenity-desc">
+            Dedicated indoor games room with table tennis, carrom, chess, and other recreational
+            activities.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🎱</div>
+          <div class="amenity-name">Pool Room</div>
+          <div class="amenity-desc">
+            Premium billiards and pool table in an exclusive lounge setting for leisure and social
+            gatherings.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🧘</div>
+          <div class="amenity-name">Yoga & Meditation Room</div>
+          <div class="amenity-desc">
+            Serene, naturally lit space for yoga, meditation, and mindfulness practices with expert
+            guidance.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🎭</div>
+          <div class="amenity-name">Preview Theatre</div>
+          <div class="amenity-desc">
+            Double-height preview theatre with surround sound and comfortable seating for private
+            screenings.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">👴</div>
+          <div class="amenity-name">Senior Citizen Lounge</div>
+          <div class="amenity-desc">
+            Comfortable seating area with library, newspapers, and recreational facilities for
+            senior residents.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">👶</div>
+          <div class="amenity-name">Crèche</div>
+          <div class="amenity-desc">
+            Safe, supervised crèche facility for young children with trained caregivers and play
+            equipment.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏢</div>
+          <div class="amenity-name">Conference Room</div>
+          <div class="amenity-desc">
+            Professional conference room with AV equipment for business meetings and community
+            gatherings.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">💼</div>
+          <div class="amenity-name">Society Office</div>
+          <div class="amenity-desc">
+            Administrative office for society management, maintenance requests, and resident
+            services.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🧖</div>
+          <div class="amenity-name">Spa & Wellness</div>
+          <div class="amenity-desc">
+            Rejuvenation spa with massage therapy, steam, and wellness treatments for complete
+            relaxation.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏥</div>
+          <div class="amenity-name">2 Doctor's Consulting Rooms</div>
+          <div class="amenity-desc">
+            On-site medical consultation rooms with visiting doctors for basic healthcare and
+            emergencies.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">☕</div>
+          <div class="amenity-name">Outdoor Cafeteria</div>
+          <div class="amenity-desc">
+            Open-air cafeteria serving refreshments, snacks, and beverages in a relaxed garden
+            setting.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏪</div>
+          <div class="amenity-name">Supermarket</div>
+          <div class="amenity-desc">
+            Convenience store within the community for daily essentials, groceries, and household
+            items.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">💊</div>
+          <div class="amenity-name">Pharmacy</div>
+          <div class="amenity-desc">
+            On-site pharmacy for prescription medications and over-the-counter health products.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ CLUBHOUSE 2 ══════════════════ -->
+    <section class="clubhouse clubhouse-alt" id="clubhouse2">
+      <div class="reveal">
+        <div class="section-tag" style="color: #fff">Clubhouse 2</div>
+        <h2 class="section-title" style="color: #fff">
+          Hospitality &
+          <br />
+          <em style="color: var(--accent-solid)">Celebrations</em>
+        </h2>
+        <p
+          style="
+            font-size: 13px;
+            line-height: 2;
+            color: rgba(255, 255, 255, 0.65);
+            max-width: 640px;
+            margin: 14px 0 46px;
+          "
+        >
+          The second clubhouse is your venue for celebrations, dining, and hosting. Premium
+          facilities designed for events, gatherings, and guest accommodation.
+        </p>
+      </div>
+
+      <div class="clubhouse-grid reveal">
+        <div class="amenity-item">
+          <div class="amenity-icon">🍽️</div>
+          <div class="amenity-name">Restaurant / Dining Hall</div>
+          <div class="amenity-desc">
+            Full-service restaurant with multi-cuisine menu, perfect for family dinners and social
+            dining experiences.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🎊</div>
+          <div class="amenity-name">Banquet Hall</div>
+          <div class="amenity-desc">
+            Spacious banquet hall for weddings, parties, and celebrations with catering and event
+            management support.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">📋</div>
+          <div class="amenity-name">Multipurpose Hall</div>
+          <div class="amenity-desc">
+            Versatile multipurpose hall for community events, workshops, seminars, and cultural
+            programs.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🏨</div>
+          <div class="amenity-name">2 Premium Guest Suites</div>
+          <div class="amenity-desc">
+            Luxury guest suites with ensuite bathrooms, living area, and premium furnishing for VIP
+            visitors.
+          </div>
+        </div>
+        <div class="amenity-item">
+          <div class="amenity-icon">🛏️</div>
+          <div class="amenity-name">10 Guest Rooms</div>
+          <div class="amenity-desc">
+            Well-appointed guest rooms with modern amenities for hosting family and friends with
+            comfort and privacy.
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ══════════════════ GALLERY ══════════════════ -->
+    <section class="gallery" id="gallery">
+      <div class="gallery-header reveal">
+        <div>
+          <div class="section-tag">Visual Tour</div>
+          <h2 class="section-title">
+            <em>Glimpses</em>
+            of Eternity
+          </h2>
+        </div>
+      </div>
+
+      <div class="gallery-carousel-wrapper">
+        <!-- Prev Button -->
+        <button class="carousel-btn prev" id="galleryPrev">&#8592;</button>
+
+        <!-- 3-image frame -->
+        <div class="gallery-track-outer">
+          <div class="gallery-track" id="galleryTrack">
+            <div class="gallery-item" onclick="openLightbox('images/img68.jpg', '')">
+              <img src="images/img68.jpg" alt="Bathroom" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img11.jpg', ' ')">
+              <img src="images/img11.jpg" alt="Living Room" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img15.jpg', ' ')">
+              <img src="images/img15.jpg" alt="Bedroom" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img31.jpg', ' ')">
+              <img src="images/img31.jpg" alt="Kitchen" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img56.jpg', ' ')">
+              <img src="images/img56.jpg" alt="Pool" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img40.jpg', ' ')">
+              <img src="images/img40.jpg" alt="Bathroom" />
+            </div>
+            <div class="gallery-item" onclick="openLightbox('images/img64.jpg', ' ')">
+              <img src="images/img64.jpg" alt="Bathroom" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Button -->
+        <button class="carousel-btn next" id="galleryNext">&#8594;</button>
+      </div>
+
+      <!-- Dots -->
+      <div class="carousel-dots" id="carouselDots"></div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&#x2715;</button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ MASTER PLAN ══════════════════ -->
+
+    <!-- ══════════════════ FLOOR PLANS ══════════════════ -->
+
+    <!-- ══════════════════ CONSTRUCTION PROGRESS ══════════════════ -->
+
+    <!-- ══════════════════ SPECIFICATIONS SECTION ══════════════════ -->
+
+    <section class="specifications">
+      <h2 class="spec-title">SPECIFICATIONS</h2>
+
+      <div class="spec-grid">
+        <!-- STRUCTURE -->
+        <div class="spec-card">
+          <div class="spec-header">STRUCTURE</div>
+          <div class="spec-content">
+            <p>
+              <b>Super Structure:</b>
+              RCC Monolithic Shear wall slab structure, in line with the applicable codes and 2.985M
+              floor to floor height for residential floors. Block work with Solid/AAC Blocks in the
+              designated areas.
+            </p>
+            <p>
+              <b>Sub Structure:</b>
+              Basements with RCC to withstand wind and seismic Loads.
+            </p>
+          </div>
+        </div>
+
+        <!-- EXTERNAL & COMMON AREA FINISHES -->
+        <div class="spec-card">
+          <div class="spec-header">EXTERNAL & COMMON AREA FINISHES</div>
+          <div class="spec-content">
+            <p>
+              <b>Exterior:</b>
+              Paint finish over Texture on RCC wall surfaces.
+            </p>
+            <p>
+              <b>Ceiling Finishes:</b>
+              Paint finish Over RCC/ False Ceiling.
+            </p>
+            <p>
+              <b>Wall Finishes:</b>
+              Paint finish Over Texture or Putty on RCC/ Cladding.
+            </p>
+            <p>
+              <b>Floor Finishes:</b>
+              Natural Stone / Cement / Tile flooring.
+            </p>
+          </div>
+        </div>
+
+        <!-- ELEVATORS / LIFTS -->
+        <div class="spec-card">
+          <div class="spec-header">ELEVATORS / LIFTS</div>
+          <div class="spec-content">
+            <p>
+              <b>Passenger Lifts:</b>
+              Automatic elevators of reputed make in all Towers, with ARD, Surveillance, intercom
+              connectivity and VF Drive technology.
+            </p>
+            <p>
+              <b>Service Lift:</b>
+              One Automatic elevator of reputed make for Fire / Service in each Tower, with ARD,
+              Surveillance, intercom connectivity and VF Drive technology.
+            </p>
+          </div>
+        </div>
+
+        <!-- DOORS & WINDOWS -->
+        <div class="spec-card">
+          <div class="spec-header">DOORS & WINDOWS</div>
+          <div class="spec-content">
+            <p>
+              <b>Main Door:</b>
+              Engineered wood doorframe with veneer face flush shutter finished in PU polish,
+              hardware fittings of premium brand.
+            </p>
+            <p>
+              <b>Utility Door:</b>
+              UPVC Single Openable Casement Door.
+            </p>
+            <p>
+              <b>Internal Doors:</b>
+              Engineered wood doorframe with Laminate face flush shutter finished in PU polish,
+              hardware fittings of premium brand.
+            </p>
+            <p>
+              <b>Balcony Doors:</b>
+              UPVC Sliding System with single glazed glass with provision for fly mesh, designed for
+              wind loads.
+            </p>
+            <p>
+              <b>Windows:</b>
+              UPVC Fixed / Casement System with single glazed glass with provision for fly mesh,
+              designed for wind loads.
+            </p>
+            <p>
+              <b>Ventilators:</b>
+              UPVC Fixed / Casement System with pinned glazed glass with provision for exhaust fan.
+            </p>
+          </div>
+        </div>
+
+        <!-- LIVING / DINING / DRAWING ROOM -->
+        <div class="spec-card">
+          <div class="spec-header">DRAWING / LIVING / DINING ROOM</div>
+          <div class="spec-content">
+            <p>
+              <b>Walls:</b>
+              Premium Acrylic paint over two coats of Putty on RCC/Plaster Surface.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              False Ceiling cornice as per design to cover the services lines, finished with premium
+              acrylic paint.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Vitrified tiles of reputed make.
+            </p>
+            <p>
+              <b>HVAC:</b>
+              Provision for Drain & Power and Routing Provision for Copper pipe.
+            </p>
+            <p>
+              <b>TV:</b>
+              Wall mounted TV provision with LAN Points in Drawing, Living/Dining areas.
+            </p>
+          </div>
+        </div>
+
+        <!-- BEDROOMS -->
+        <div class="spec-card">
+          <div class="spec-header">BEDROOMS</div>
+          <div class="spec-content">
+            <p>
+              <b>Walls:</b>
+              Premium Acrylic paint over two coats of Putty on RCC/Plaster Surface.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              False Ceiling Cornice as per design to cover the services lines, finished with premium
+              acrylic paint.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Vitrified tiles of reputed make.
+            </p>
+            <p>
+              <b>HVAC:</b>
+              Provision for Drain & Power and Routing Provision for Copper pipe.
+            </p>
+            <p>
+              <b>TV:</b>
+              Wall mounted TV provision with LAN point in Master Bedroom.
+            </p>
+          </div>
+        </div>
+
+        <!-- KITCHEN -->
+        <div class="spec-card">
+          <div class="spec-header">KITCHEN</div>
+          <div class="spec-content">
+            <p>No Kitchen Counters are provided; plumbing provision for Sink will be provided.</p>
+            <p>
+              <b>Walls:</b>
+              Premium Acrylic paint over two coats of Putty on RCC/Plaster Surface.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              False Ceiling Cornice as per design, finished with premium acrylic paint.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Vitrified tiles of reputed make.
+            </p>
+            <p>
+              <b>RO:</b>
+              Electrical and Plumbing Provision for RO.
+            </p>
+            <p>
+              <b>Exhaust/Chimney:</b>
+              Electrical & Space provision to fix the Exhaust fan/Chimney.
+            </p>
+          </div>
+        </div>
+
+        <!-- BALCONY -->
+        <div class="spec-card">
+          <div class="spec-header">BALCONIES</div>
+          <div class="spec-content">
+            <p>
+              <b>Walls:</b>
+              Premium Acrylic Paint over Texture/Putty on RCC walls.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              Premium Acrylic Paint over Putty on RCC Surface.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Vitrified tiles of reputed make.
+            </p>
+            <p>
+              <b>Railing:</b>
+              MS Railing.
+            </p>
+          </div>
+        </div>
+
+        <!-- UTILITY -->
+        <div class="spec-card">
+          <div class="spec-header">UTILITY</div>
+          <div class="spec-content">
+            <p>
+              <b>Walls:</b>
+              Ceramic/Vitrified Tile Dado on walls up to 1200 mm height.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              False Ceiling Cornice as per design, finished with premium acrylic paint.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Ceramic/Vitrified tiles of reputed make.
+            </p>
+            <p>
+              <b>Dishwasher:</b>
+              Electrical and Plumbing Provision for Dishwasher.
+            </p>
+            <p>
+              <b>Washing Machine:</b>
+              Electrical and Plumbing Provision for Washing Machine.
+            </p>
+          </div>
+        </div>
+
+        <!-- TOILET -->
+        <div class="spec-card">
+          <div class="spec-header">TOILET</div>
+          <div class="spec-content">
+            <p>
+              <b>Walls:</b>
+              Ceramic/Vitrified Tile Dado up to False Ceiling; above painted with Primer.
+            </p>
+            <p>
+              <b>Ceiling:</b>
+              Grid False Ceiling as per design.
+            </p>
+            <p>
+              <b>Flooring:</b>
+              Ceramic/Vitrified tile flooring.
+            </p>
+            <p>
+              <b>Sanitary Fittings:</b>
+              Reputed make Sanitary fixtures will be provided.
+            </p>
+            <p>
+              <b>Geyser:</b>
+              Electrical & Plumbing Provision will be given.
+            </p>
+            <p>
+              <b>CP Fittings:</b>
+              Reputed make CP fittings will be provided.
+            </p>
+            <p>
+              <b>Exhaust Fan:</b>
+              Electrical & Space provision will be provided.
+            </p>
+          </div>
+        </div>
+
+        <!-- ELECTRICAL -->
+        <div class="spec-card">
+          <div class="spec-header">ELECTRICAL</div>
+          <div class="spec-content">
+            <p>Provision for Call Bell point.</p>
+            <p>6A sockets in all rooms for general use.</p>
+            <p>
+              <b>Switches:</b>
+              Reputed make switches will be provided.
+            </p>
+            <p>
+              Provision for Hob, Chimney, Refrigerator, Microwave/Oven, Mixer/Grinder in Kitchen.
+            </p>
+            <p>Provision for Dishwasher and Washing Machine in utility area.</p>
+          </div>
+        </div>
+
+        <!-- TELECOMMUNICATIONS & INTERNET -->
+        <div class="spec-card">
+          <div class="spec-header">TELECOMMUNICATIONS & INTERNET</div>
+          <div class="spec-content">
+            <p>Telephone provision in Living Room.</p>
+            <p>Intercom connectivity in Living area to security.</p>
+            <p>LAN points at all TV locations.</p>
+          </div>
+        </div>
+
+        <!-- ELECTRICAL INFRASTRUCTURE -->
+        <div class="spec-card">
+          <div class="spec-header">ELECTRICAL INFRASTRUCTURE</div>
+          <div class="spec-content">
+            <p>100% DG Backup with auto change over (excluding EV charging).</p>
+            <p>Provision for Common EV Charging Stations located in basements.</p>
+            <p>Centralised UPS power supply for emergency lighting in common areas.</p>
+          </div>
+        </div>
+
+        <!-- WTP & STP -->
+        <div class="spec-card">
+          <div class="spec-header">WTP & STP</div>
+          <div class="spec-content">
+            <p>Treated domestic water supply to all apartments through Hydro Pneumatic system.</p>
+            <p>SBR type STP in basements.</p>
+            <p>Treated water from STP used for irrigation & flushing.</p>
+            <p>
+              Dedicated storage tank for Terrace rainwater collection in basements, further used for
+              domestic purposes through WTP.
+            </p>
+          </div>
+        </div>
+
+        <!-- SECURITY, BMS & BEMS -->
+        <div class="spec-card">
+          <div class="spec-header">SECURITY, BMS & BEMS</div>
+          <div class="spec-content">
+            <p>Centralised Billing for Electricity, Water & LPG consumption.</p>
+            <p>
+              Surveillance in Basements, Ground Level common areas, Entry/Exit for each Tower and in
+              all elevators.
+            </p>
+            <p>Intercom connectivity in each lift and connectivity to security room.</p>
+          </div>
+        </div>
+
+        <!-- FIRE & LIFE SAFETY -->
+        <div class="spec-card">
+          <div class="spec-header">FIRE & LIFE SAFETY</div>
+          <div class="spec-content">
+            <p>Fire hydrant and sprinkler system in all floors and basements.</p>
+            <p>Fire alarm and Public Addressing system in all floors and basements.</p>
+            <p>Fire command centre at ground level.</p>
+          </div>
+        </div>
+
+        <!-- LPG / CNG -->
+        <div class="spec-card">
+          <div class="spec-header">LPG / CNG</div>
+          <div class="spec-content">
+            <p>
+              Supply of gas from centralised Gas bank to all individual apartments with pre-paid gas
+              meters or from city piped gas supply.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ══════════════════ ENQUIRY ══════════════════ -->
+    <div class="enquiry" id="enquiry">
+      <div class="enquiry-image"></div>
+      <div class="enquiry-form-wrap reveal">
+        <div class="section-tag">Ready to Move Forward?</div>
+        <h2 class="form-title">
+          Life Changed.
+          <br />
+          <em>Your Home Didn't.</em>
+        </h2>
+        <p class="form-sub">
+          Rooms feel tighter. Days feel busier. What you truly need isn't just a larger apartment —
+          but quieter mornings, healthier surroundings, and spaces that adapt to growing routines.
+          This community is created for that next chapter.
+        </p>
+
+        <div
+          id="inlineSuccessMsg"
+          style="
+            display: none;
+            margin-top: 20px;
+            padding: 18px 20px;
+            border: 1px solid rgba(158, 28, 61, 0.3);
+            background: rgba(158, 28, 61, 0.06);
+            color: var(--accent-solid);
+            font-size: 13px;
+            letter-spacing: 0.06em;
+            line-height: 1.8;
+            text-align: center;
+          "
+        >
+          ✦ &nbsp;Thank you! Our concierge will be in touch within 2 hours.
+        </div>
+      </div>
+    </div>
+    <footer class="footer-main">
+      <!-- Brand Section -->
+      <section class="footer-brand-section">
+        <div class="footer-brand-container">
+          <h2 class="footer-brand-title">By a Brand You Can Trust</h2>
+          <div class="footer-logos">
+            <div class="footer-logo-item">
+              <img src="images/logop.png" alt="Candeur" class="footer-brand-logo" />
+            </div>
+            <div class="footer-logo-divider"></div>
+            <div class="footer-logo-item">
+              <div class="footer-project-name">
+                <img src="images/logo.png" alt="Candeur" class="footer-brand-logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Enquire Now Section -->
+      <section class="footer-enquiry-section">
+        <div class="footer-enquiry-container">
+          <h3 class="footer-enquiry-title">Enquire Now</h3>
+          <form
+            class="footer-enquiry-form"
+            id="footerEnquiryForm"
+            onsubmit="submitFooterEnquiry(event)"
+          >
+            <div class="footer-form-row">
+              <div class="footer-form-field">
+                <input type="text" id="f_name" placeholder="Full name" required />
+              </div>
+
+              <div class="footer-form-field">
+                <input type="email" id="f_email" placeholder="Email ID" required />
+              </div>
+
+              <div class="footer-form-field footer-phone-field">
+                <div class="footer-country-code">
+                  <span class="footer-flag">🇮🇳</span>
+                  <span class="footer-code">+91</span>
+                  <span class="footer-dropdown-arrow">▼</span>
+                </div>
+                <input
+                  type="tel"
+                  id="f_phone"
+                  placeholder="Mobile number"
+                  required
+                  pattern="[0-9]{10}"
+                />
+              </div>
+            </div>
+            <div class="footer-form-row-2">
+              <div class="footer-form-field footer-budget-field">
+                <select id="f_budget" required>
+                  <option value="">Please specify your budget</option>
+                  <option>₹40-60 Lakhs</option>
+                  <option>₹60-80 Lakhs</option>
+                  <option>₹80 Lakhs - 1 Cr</option>
+                  <option>₹1 Cr+</option>
+                </select>
+              </div>
+
+              <button type="submit" class="footer-submit-btn" id="footerSubmitBtn">
+                BOOK A SITE VISIT
+              </button>
+            </div>
+            <div class="footer-form-field checkbox-field">
+              <label class="checkbox-label">
+                <input type="checkbox" id="f_consent" checked required />
+                <span>
+                  I agree to be contacted by Candeur Eternia via call, SMS, email, or WhatsApp.
+                </span>
+              </label>
+            </div>
+          </form>
+
+          <div
+            id="footerSuccessMsg"
+            style="
+              display: none;
+              margin-top: 20px;
+              padding: 20px;
+              background: rgba(76, 175, 80, 0.1);
+              border: 1px solid #4caf50;
+              border-radius: 8px;
+              color: #4caf50;
+              text-align: center;
+            "
+          >
+            ✓ Thank you! Our team will contact you soon.
+          </div>
+        </div>
+      </section>
+
+      <!-- Emotional CTA Section -->
+      <section class="footer-cta-section">
+        <div class="footer-cta-container">
+          <h2 class="footer-cta-title">
+            You were never looking to move away from Bachupally.
+            <br />
+            <em>You were looking to move forward.</em>
+          </h2>
+
+          <div class="footer-cta-content">
+            <div class="footer-cta-left">
+              <p class="footer-cta-solution">
+                What you truly need isn't just a larger apartment
+                <br />
+                but quieter mornings, healthier surroundings, and spaces that adapt to growing
+                routines.
+              </p>
+            </div>
+            <div class="footer-cta-right">
+              <p class="footer-cta-closing">
+                This community is created for that next chapter
+                <br />
+                <strong>
+                  an upgrade in living, without leaving the neighbourhood you already belong to.
+                </strong>
+              </p>
+              <button class="footer-cta-btn" onclick="openPopup()">Book a Site Visit</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom-bar">
+        <div class="footer-bottom-bar">
+          <p class="footer-copy">© 2026 Candeur Eternia. All rights reserved.</p>
+          <p class="footer-rera">RERA Reg. No: P02400006874 | TSRERA Approved</p>
+        </div>
+        <div class="ft-social">
+          <!-- Instagram -->
+          <a
+            href=" https://www.instagram.com/candeureternia/"
+            class="ft-social-link"
+            title="Instagram"
+            target="_blank"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+              />
+            </svg>
+          </a>
+          <!-- Facebook -->
+          <a
+            href=" https://www.facebook.com/candeureternia"
+            class="ft-social-link"
+            title="Facebook"
+            target="_blank"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+              />
+            </svg>
+          </a>
+          <!-- Twitter / X -->
+          <a
+            href="https://www.x.com/candeureternia"
+            class="ft-social-link"
+            title="X (Twitter)"
+            target="_blank"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"
+              />
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="ft-social-link" title="YouTube" target="_blank">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"
+              />
+            </svg>
+          </a>
+
+          <!-- LinkedIn -->
+        </div>
+      </div>
+    </footer>
+    <!-- ══════════════════ BROCHURE POPUP ══════════════════ -->
+    <div
+      class="brochure-overlay"
+      id="brochurePopup"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Download Brochure"
+    >
+      <div class="brochure-box">
+        <button class="brochure-close" id="brochureClose" aria-label="Close">&times;</button>
+
+        <!-- Form state -->
+        <div id="brochureFormWrap">
+          <div class="brochure-header">
+            <div class="brochure-header-img">
+              <span class="brochure-header-img-text">Candeur Eternia · Digital Brochure 2026</span>
+            </div>
+            <h3 class="brochure-title">
+              Download
+              <em>Brochure</em>
+            </h3>
+            <p class="brochure-sub">
+              Get the full Eternia story — floor plans, amenities, pricing &amp; more — delivered as
+              a beautifully crafted PDF.
+            </p>
+            <div class="brochure-features">
+              <span class="brochure-feature">Floor Plans</span>
+              <span class="brochure-feature">Pricing Details</span>
+              <span class="brochure-feature">Amenity Guide</span>
+              <span class="brochure-feature">Location Map</span>
+            </div>
+          </div>
+          <div class="brochure-form-wrap">
+            <form class="brochure-form" id="brochureForm" onsubmit="submitBrochure(event)">
+              <div
+                class="brochure-form .form-row"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"
+              >
+                <div class="form-group">
+                  <label>First Name</label>
+                  <input type="text" id="bName" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label>Last Name</label>
+                  <input type="text" placeholder="Last name" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" id="bPhone" placeholder="+91 00000 00000" required />
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="bEmail" placeholder="your@email.com" required />
+              </div>
+              <button type="submit" class="brochure-submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Brochure
+              </button>
+              <p class="brochure-privacy">🔒 We respect your privacy. No unsolicited calls.</p>
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="bConsent" checked required />
+                  <span>
+                    I agree to be contacted by Candeur Eternia and consent to receive information
+                    about the project via call, SMS, email, or WhatsApp.
+                  </span>
+                </label>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Success + download state -->
+        <div class="brochure-success" id="brochureSuccess">
+          <div class="brochure-success-anim">✓</div>
+          <h3 class="brochure-success-title">
+            Your
+            <em>Brochure</em>
+            <br />
+            is Ready
+          </h3>
+          <p class="brochure-success-msg">
+            Thank you! Your download will begin automatically. Save it and explore Eternia at your
+            leisure.
+          </p>
+          <button class="brochure-download-btn" onclick="triggerBrochureDownload()">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              width="16"
+              height="16"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Again
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Floating Brochure Button -->
+    <!-- ══════════════════ VERTICAL FLOATING SIDEBAR ══════════════════ -->
+    <div class="float-sidebar">
+      <!-- Enquire Now tab -->
+      <button class="float-tab float-tab-enquire" onclick="openPopup()" aria-label="Enquire Now">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+        Enquire Now
+      </button>
+      <!-- Brochure tab -->
+      <button
+        class="float-tab float-tab-brochure"
+        onclick="openBrochurePopup()"
+        aria-label="Download Brochure"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="16" y1="13" x2="8" y2="13" />
+          <line x1="16" y1="17" x2="8" y2="17" />
+        </svg>
+        Brochure
+      </button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
