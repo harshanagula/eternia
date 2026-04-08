@@ -1,5 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap");
-
+@font-face {
+  font-family: "MyCustomFont";
+  src:
+    url("/fonts/ivy-mode-regular.woff2") format("woff2"),
+    url("/fonts/ivy-mode-regular.woff") format("woff");
+  font-style: normal;
+}
 :root {
   --primary-gradient: linear-gradient(135deg, #9e1c3d 0%, #7a0f2a 30%, #4b1f4f 65%, #1e2148 100%);
   --primary-gradient-rev: linear-gradient(
@@ -68,44 +74,9 @@ body {
 /* ─── CURSOR ─── */
 .cursor,
 .cursor-ring {
-  display: none;
+  display: block;
 }
-@media (pointer: fine) {
-  body {
-    cursor: none;
-  }
-  button,
-  a,
-  select,
-  input {
-    cursor: none;
-  }
-  .cursor {
-    display: block;
-    position: fixed;
-    width: 10px;
-    height: 10px;
-    background: var(--gold);
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 10000;
-    transform: translate(-50%, -50%);
-    box-shadow: 0 0 12px rgba(201, 169, 110, 0.8);
-  }
-  .cursor-ring {
-    display: block;
-    position: fixed;
-    width: 36px;
-    height: 36px;
-    border: 1px solid var(--gold);
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 9999;
-    transform: translate(-50%, -50%);
-    transition: all 0.15s ease;
-    opacity: 0.5;
-  }
-}
+
 /* ═══════════════════ NAV ═══════════════════ */
 nav {
   position: fixed;
@@ -252,7 +223,7 @@ nav.scrolled .nav-logo {
   color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
   font-size: 22px;
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-weight: 300;
   letter-spacing: 0.15em;
   transition: color 0.3s;
@@ -280,7 +251,7 @@ nav.scrolled .nav-logo {
 .hero {
   position: relative;
   width: 100%;
-  min-height: 100vh;
+  min-height: 103vh;
   overflow: hidden;
   padding: 120px 0 80px 0;
   background: #0a080f;
@@ -307,7 +278,7 @@ nav.scrolled .nav-logo {
 
 .hero-video {
   position: absolute;
-  top: 44.5%;
+  top: 47%;
   left: 50%;
   width: 100%;
   height: auto;
@@ -380,10 +351,10 @@ nav.scrolled .nav-logo {
 }
 
 .rera-heading {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 26px;
   font-weight: 400;
-  font-style: italic;
+
   color: #d4a84b;
   letter-spacing: 0.04em;
   margin: 0;
@@ -470,7 +441,7 @@ nav.scrolled .nav-logo {
   font-size: 11px;
   color: rgba(240, 230, 208, 0.3);
   letter-spacing: 0.05em;
-  font-style: italic;
+
   margin: 0;
 }
 /* ═══════════════════ HERO-1 ═══════════════════ */
@@ -535,8 +506,8 @@ nav.scrolled .nav-logo {
   background: var(--gold);
 }
 .hero-title {
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(42px, 7vw, 75px);
+  font-family: "MyCustomFont";
+  font-size: clamp(42px, 7vw, 70px);
   font-weight: 300;
   line-height: 1.05;
   letter-spacing: -0.01em;
@@ -545,7 +516,6 @@ nav.scrolled .nav-logo {
   text-shadow: 0 2px 30px rgba(0, 0, 0, 0.5);
 }
 .hero-title em {
-  font-style: italic;
   color: var(--gold);
 }
 .hero-subtitle {
@@ -599,7 +569,7 @@ nav.scrolled .nav-logo {
   backdrop-filter: blur(10px);
 }
 .badge-text {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 18px;
   font-weight: 300;
   color: var(--gold);
@@ -671,23 +641,21 @@ section {
   background: var(--gold);
 }
 .section-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: clamp(30px, 4vw, 54px);
   font-weight: 300;
   line-height: 1.15;
 }
 .section-title em {
-  font-style: italic;
   color: var(--gold);
 }
 .section-titlee {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: clamp(30px, 4vw, 54px);
   font-weight: 300;
   line-height: 1.15;
 }
 .section-titlee em {
-  font-style: italic;
   color: var(--accent-solid);
 }
 
@@ -857,7 +825,7 @@ section {
   margin-bottom: 6px;
 }
 .unit-name {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 28px;
   font-weight: 300;
   margin-bottom: 4px;
@@ -887,7 +855,7 @@ section {
   display: block;
   color: var(--gold);
   font-size: 15px;
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-weight: 300;
 }
 
@@ -1070,7 +1038,7 @@ section {
   gap: 6px;
 }
 .distance-mins {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 26px;
   font-weight: 300;
   color: var(--accent-solid);
@@ -1174,7 +1142,7 @@ section {
   stroke: var(--gold);
 }
 .highlight-value {
-  font-family: "Montserrat";
+  font-family: "MyCustomFont";
   font-size: 46px;
   font-weight: 300;
   background: var(--gold-gradient);
@@ -1230,7 +1198,7 @@ section {
   color: var(--accent-solid);
 }
 .clubhouse > .reveal p {
-  color: rgba(252, 252, 253, 0.65) !important;
+  color: rgb(31 41 55) !important;
 }
 
 .clubhouse-grid {
@@ -1287,7 +1255,7 @@ section {
   z-index: 1;
 }
 .amenity-name {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 20px;
   color: var(--accent-solid);
   margin-bottom: 10px;
@@ -1782,14 +1750,13 @@ section {
   margin-bottom: 10px;
 }
 .fp-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 44px;
   font-weight: 300;
   color: #f0e8d8;
   line-height: 1.05;
 }
 .fp-title em {
-  font-style: italic;
   color: var(--gold);
 }
 .fp-bhk-tabs {
@@ -2162,7 +2129,7 @@ section {
   z-index: 1;
 }
 .faq-cta h3 {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 32px;
   font-weight: 400;
   color: var(--white);
@@ -2291,14 +2258,13 @@ section {
   z-index: 1;
 }
 .form-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 42px;
   font-weight: 300;
   margin: 14px 0 6px;
   color: #fff;
 }
 .form-title em {
-  font-style: italic;
   color: var(--gold);
 }
 .form-sub {
@@ -2394,7 +2360,7 @@ section {
   z-index: 1;
 }
 .footer-brand-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 42px;
   font-weight: 300;
   background: var(--gold-gradient);
@@ -2445,7 +2411,7 @@ section {
   margin: 0 auto;
 }
 .footer-enquiry-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 32px;
   font-weight: 300;
   color: #fff;
@@ -2572,7 +2538,7 @@ section {
   z-index: 1;
 }
 .footer-cta-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 40px;
   font-weight: 300;
   color: var(--white);
@@ -2582,7 +2548,6 @@ section {
 }
 .footer-cta-title em {
   color: var(--gold);
-  font-style: italic;
 }
 .footer-cta-content {
   display: grid;
@@ -2782,7 +2747,7 @@ section {
   flex-direction: column;
 }
 .popup-main-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 32px;
   font-weight: 400;
   background: var(--gold-gradient);
@@ -2929,7 +2894,7 @@ section {
   padding-top: 8px;
 }
 .info-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 26px;
   font-weight: 400;
   background: var(--gold-gradient);
@@ -3001,7 +2966,7 @@ section {
   }
 }
 .success-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 36px;
   font-weight: 300;
   color: white;
@@ -3010,7 +2975,6 @@ section {
 }
 .success-title em {
   color: var(--gold);
-  font-style: italic;
 }
 .success-msg {
   font-size: 14px;
@@ -3342,13 +3306,12 @@ section {
   color: var(--accent-solid);
 }
 .brochure-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 30px;
   font-weight: 300;
   margin-bottom: 6px;
 }
 .brochure-title em {
-  font-style: italic;
   color: var(--accent-solid);
 }
 .brochure-sub {
@@ -3488,14 +3451,13 @@ section {
   animation: successPop 0.5s cubic-bezier(0.22, 0.61, 0.36, 1) both;
 }
 .brochure-success-title {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "MyCustomFont";
   font-size: 28px;
   font-weight: 300;
   margin-bottom: 10px;
 }
 .brochure-success-title em {
   color: var(--accent-solid);
-  font-style: italic;
 }
 .brochure-success-msg {
   font-size: 13px;

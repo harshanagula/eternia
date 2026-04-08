@@ -53,7 +53,7 @@ const CRM = {
   SF_OID: "00DdN00000gSniL", // Get from Salesforce Setup
   SF_ENDPOINT: "https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8",
   SF_LEAD_SRC: "Website",
-  SF_ENABLED: false, // Set to true after configuring
+  SF_ENABLED: true, // Set to true after configuring
 
   // ── Google Sheets Configuration ───────────────────────
   GS_URL:
@@ -208,8 +208,8 @@ async function submitBrochure(e) {
     lastName: document.getElementById("bLastName")?.value.trim() || "",
     phone: document.getElementById("bPhone").value.trim(),
     email: document.getElementById("bEmail").value.trim(),
-    config: "",
-    budget: "",
+    config: document.getElementById("bConfig").value,
+    budget: document.getElementById("bBudget").value,
     consent: document.getElementById("bConsent").checked ? "Yes" : "No",
   };
 
@@ -220,10 +220,10 @@ async function submitBrochure(e) {
   generateBrochurePDF();
 
   // Show success message
-  alert("✓ Brochure downloaded! Check your downloads folder.");
+  // alert("✓ Brochure downloaded! Check your downloads folder.");
   setTimeout(() => {
     window.location.href = "thankyou.html";
-  }, 1000);
+  }, 500);
   // Re-check the consent box after reset
   document.getElementById("bConsent").checked = true;
   function generateBrochurePDF() {
@@ -258,7 +258,9 @@ async function submitPopup(e) {
   if (btn) setLoading(btn, false);
 
   // Show success state
-  window.location.href = "thankyou.html";
+  setTimeout(() => {
+    window.location.href = "thankyou.html";
+  }, 500);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -280,7 +282,7 @@ async function submitFooterEnquiry(e) {
     lastName: lastName,
     phone: document.getElementById("f_phone").value.trim(),
     email: document.getElementById("f_email").value.trim(),
-    config: "",
+    config: document.getElementById("f_config").value,
     budget: document.getElementById("f_budget").value,
     consent: document.getElementById("f_consent").checked ? "Yes" : "No",
   };
@@ -288,7 +290,9 @@ async function submitFooterEnquiry(e) {
   await submitLead(data);
   if (btn) setLoading(btn, false);
 
-  window.location.href = "thankyou.html";
+  setTimeout(() => {
+    window.location.href = "thankyou.html";
+  }, 500);
 }
 
 /* ─────────────────────────────────────────────────────
